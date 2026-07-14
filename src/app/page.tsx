@@ -124,7 +124,7 @@ export default function HomePage() {
 
       {/* 标题 */}
       <div className="text-center mb-10">
-        <h1 className="text-5xl font-bold text-gray-800 mb-4">
+        <h1 className="text-5xl font-bold text-purple-600 mb-4">
           哄哄模拟器
         </h1>
         <p className="text-lg text-gray-500">
